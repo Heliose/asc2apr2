@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Debashis Chatterjee Joins Ascendion Board | Ascendion</title>
+<meta name="description" content="Ascendion announces the appointment of Debashis Chatterjee to its Board of Directors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+/* ── FONT ────────────────────────────────────────────────── */
+@font-face {
+  font-family: 'PP Neue Machina';
+  src: url('../ascendion-website-main/assets/fonts/PPNeueMachina-PlainRegular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── TOKENS ──────────────────────────────────────────────── */
+:root {
+  --primary-500: #6464d7;
+  --primary-900: #5a37af;
+  --accent-100:  #2ddcaa;
+  --accent-500:  #009673;
+  --neutral-0:   #ffffff;
+  --neutral-100: #f4f4f4;
+  --neutral-200: #cccccc;
+  --neutral-400: #999999;
+  --neutral-600: #666666;
+  --neutral-700: #333333;
+  --neutral-800: #1a1a1a;
+  --neutral-900: #000000;
+
+  --bg-default:     #ffffff;
+  --bg-subtle:      #f4f4f4;
+  --bg-dark:        #000000;
+  --bg-dark-subtle: #1a1a1a;
+  --text-primary:   #000000;
+  --text-secondary: #333333;
+  --text-inv:       #ffffff;
+  --text-inv-2:     #cccccc;
+  --text-highlight: #6464d7;
+  --text-hi-inv:    #2ddcaa;
+  --text-disabled:  #666666;
+  --border:         #999999;
+
+  --font-display: 'PP Neue Machina', sans-serif;
+  --font-primary: 'Inter', sans-serif;
+  --px: 80px;
+  --py: 80px;
+}
+
+/* ── RESET ───────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-primary); font-size: 18px; line-height: 1.65; color: var(--text-primary); background: var(--bg-default); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+button { cursor: pointer; border: none; background: none; font: inherit; }
+
+/* ── TYPE SCALE ──────────────────────────────────────────── */
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.01em; }
+h4, h5     { font-family: var(--font-primary); font-weight: 400; }
+h1 { font-size: clamp(36px, 4.5vw, 64px); line-height: 1.05; }
+h2 { font-size: clamp(28px, 3vw, 48px); line-height: 1.1; }
+h3 { font-size: clamp(20px, 2vw, 32px); line-height: 1.2; }
+h4 { font-size: 24px; line-height: 1.3; }
+
+/* ── CONTAINER ───────────────────────────────────────────── */
+.container { max-width: 1440px; margin: 0 auto; padding-left: var(--px); padding-right: var(--px); }
+section { padding-top: var(--py); padding-bottom: var(--py); }
+.s-head { margin-bottom: 56px; }
+
+/* ── SECTION LABEL ───────────────────────────────────────── */
+.lbl {
+  display: flex; align-items: center; justify-content: center;
+  gap: 16px; font-family: var(--font-primary);
+  font-size: 13px; font-weight: 500; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--accent-100); margin-bottom: 24px;
+}
+.lbl::before, .lbl::after { content: ''; flex: 1; height: 1px; background: currentColor; opacity: 0.3; }
+.lbl--dark { color: var(--primary-500); }
+
+/* ── SCROLL REVEAL ───────────────────────────────────────── */
+.rv { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease-in-out, transform 0.7s ease-in-out; }
+.rv.in { opacity: 1; transform: translateY(0); }
+.rv.d1 { transition-delay: 0.1s; }
+.rv.d2 { transition-delay: 0.2s; }
+.rv.d3 { transition-delay: 0.3s; }
+
+/* ── BUTTONS ─────────────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-primary); font-size: 16px; font-weight: 500;
+  letter-spacing: 0.02em; border-radius: 2px; padding: 14px 20px;
+  line-height: 1; white-space: nowrap; cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.btn__icon { display: inline-flex; align-items: center; justify-content: center; transition: transform 0.2s ease; flex-shrink: 0; }
+.btn:hover .btn__icon { transform: translateX(3px); }
+.btn-primary { background: #000; color: #fff; border: none; }
+.btn-primary .btn__icon { color: #6464d7; }
+.btn-primary:hover { background: #1a1a1a; }
+.btn-ghost { background: transparent; color: #000; border: 1px solid #000; }
+.btn-ghost .btn__icon { color: #6464d7; }
+.btn-ghost:hover { background: #f4f4f4; }
+.btn-ghost-inv { background: transparent; color: #fff; border: 1px solid #fff; }
+.btn-ghost-inv .btn__icon { color: #fff; }
+.btn-ghost-inv:hover { background: rgba(255,255,255,0.08); }
+.btn-text { background: none; color: #6464d7; padding: 0; }
+.btn-text:hover { color: #5a37af; }
+.btn-text-inv { background: none; color: #2ddcaa; padding: 0; }
+.btn-text-inv:hover { color: #009673; }
+.btn-sm { font-size: 14px; padding: 10px 16px; }
+
+/* ════════════════════════════════════════════════════════════
+   NAV  — bg: #f4f4f4
+════════════════════════════════════════════════════════════ */
+.nav {
+  position: sticky; top: 0; z-index: 200;
+  background: var(--bg-subtle);
+  height: 86px;
+  display: flex; align-items: center;
+  transition: box-shadow 0.2s;
+}
+.nav.scrolled { box-shadow: 0 1px 0 var(--neutral-200); }
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  width: 100%;
+}
+.nav-logo { display: flex; flex-direction: column; gap: 0; }
+.nav-logo-text { font-family: var(--font-primary); font-size: 18px; font-weight: 800; letter-spacing: -0.03em; color: #000; line-height: 1; }
+.nav-logo-tagline { font-size: 11px; font-weight: 400; color: #666666; letter-spacing: 0; line-height: 1.2; margin-top: 2px; }
+.nav-menu { display: flex; align-items: center; gap: 4px; }
+.nav-links-list { display: flex; align-items: center; gap: 4px; list-style: none; margin-right: 12px; }
+.nav-link {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 16px; font-weight: 400; color: var(--text-primary);
+  padding: 6px 10px; border-radius: 2px;
+  transition: color 0.2s;
+}
+.nav-link:hover { color: var(--primary-900); }
+.nav-link.active { color: var(--primary-500); }
+.nav-link--aava { color: var(--primary-500); font-weight: 500; }
+.nav-link--aava:hover { color: var(--primary-900); }
+.nav-link--aava sup { font-size: 10px; vertical-align: super; }
+.nav-link svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: 0.5; }
+.nav-toggle {
+  display: none; flex-direction: column; gap: 5px;
+  width: 24px; cursor: pointer; padding: 4px 0;
+}
+.nav-toggle span { display: block; height: 1.5px; background: var(--text-primary); border-radius: 2px; transition: all 0.3s; }
+
+/* ════════════════════════════════════════════════════════════
+   HERO  — bg: #000000
+════════════════════════════════════════════════════════════ */
+.pr-hero {
+  background: var(--bg-dark);
+  padding-top: 64px;
+  padding-bottom: 0;
+  position: relative;
+  overflow: hidden;
+}
+/* Subtle grid texture */
+.pr-hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+}
+.pr-hero-inner { position: relative; z-index: 1; }
+
+.pr-breadcrumb {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; color: var(--neutral-400);
+  margin-bottom: 36px;
+}
+.pr-breadcrumb a { color: var(--neutral-400); transition: color 0.2s; }
+.pr-breadcrumb a:hover { color: var(--neutral-200); }
+.pr-breadcrumb svg { width: 10px; height: 10px; opacity: 0.4; flex-shrink: 0; }
+
+.pr-meta {
+  display: flex; align-items: center; gap: 16px;
+  margin-bottom: 28px; flex-wrap: wrap;
+}
+.pr-tag {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: #000;
+  background: var(--accent-100);
+  padding: 5px 12px; border-radius: 2px;
+}
+.pr-date {
+  font-size: 14px; color: var(--neutral-400);
+  font-weight: 400;
+}
+
+.pr-hero h1 {
+  color: var(--text-inv);
+  max-width: 860px;
+  margin-bottom: 56px;
+}
+
+/* Hero image placeholder */
+.pr-hero-img {
+  width: 100%;
+  aspect-ratio: 21 / 8;
+  background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 50%, #1a1a1a 100%);
+  position: relative;
+  overflow: hidden;
+}
+/* Subtle vignette overlay */
+.pr-hero-img::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgba(0,0,0,0.7) 100%);
+}
+
+/* ════════════════════════════════════════════════════════════
+   ARTICLE  — bg: #ffffff
+════════════════════════════════════════════════════════════ */
+.pr-article { background: var(--bg-default); }
+
+.pr-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 80px;
+  align-items: start;
+}
+
+/* ── MAIN CONTENT ─────────────────────────────────────────── */
+.pr-main {}
+
+/* Key highlights panel */
+.pr-highlights {
+  background: var(--bg-dark);
+  border-radius: 2px;
+  padding: 40px 48px;
+  margin-bottom: 48px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.pr-highlights::before {
+  content: '';
+  position: absolute; left: 0; top: 0; right: 0;
+  height: 2px; background: var(--accent-100);
+}
+.pr-highlights-label {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--accent-100);
+  margin-bottom: 36px;
+  display: flex; align-items: center; gap: 10px;
+}
+.pr-highlights-label::after {
+  content: ''; flex: 1; height: 1px; background: var(--accent-100); opacity: 0.2;
+}
+/* 3-col numbered grid */
+.pr-hi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+}
+.pr-hi-item {
+  padding-right: 40px;
+  margin-right: 40px;
+  border-right: 1px solid rgba(255,255,255,0.07);
+}
+.pr-hi-item:last-child { border-right: none; padding-right: 0; margin-right: 0; }
+.pr-hi-num {
+  font-family: var(--font-display);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--accent-100);
+  opacity: 0.25;
+  margin-bottom: 18px;
+  letter-spacing: -0.02em;
+}
+.pr-hi-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-inv);
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+.pr-hi-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--neutral-400);
+  margin: 0;
+}
+
+/* Dateline */
+.pr-dateline {
+  font-size: 16px; font-weight: 500; color: var(--text-secondary);
+  margin-bottom: 28px;
+}
+
+/* Body paragraphs */
+.pr-body p {
+  font-size: 18px; line-height: 1.75;
+  color: var(--text-primary);
+  margin-bottom: 28px;
+}
+.pr-body p:last-child { margin-bottom: 0; }
+
+/* Pull quote */
+.pr-quote {
+  border-left: 3px solid var(--primary-500);
+  padding: 20px 0 20px 32px;
+  margin: 40px 0;
+}
+.pr-quote p {
+  font-family: var(--font-display);
+  font-size: clamp(18px, 1.6vw, 22px);
+  font-weight: 400; line-height: 1.5;
+  color: var(--text-primary);
+  margin-bottom: 12px !important;
+}
+.pr-quote-attr {
+  font-size: 14px; font-weight: 600;
+  color: var(--text-secondary);
+  display: flex; flex-direction: column; gap: 2px;
+}
+.pr-quote-attr span { font-weight: 400; color: var(--text-disabled); }
+
+/* Inline image placeholder */
+.pr-img-block {
+  width: 100%; aspect-ratio: 16 / 7;
+  background: linear-gradient(135deg, #e8e8e8 0%, #f4f4f4 100%);
+  border-radius: 2px; margin: 36px 0;
+  position: relative; overflow: hidden;
+}
+.pr-img-block--2col {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 12px; margin: 36px 0;
+}
+.pr-img-block--2col .pr-img-cell {
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(135deg, #e8e8e8 0%, #f4f4f4 100%);
+  border-radius: 2px; overflow: hidden;
+}
+
+/* Floated person image (right) */
+.pr-img-float {
+  float: right; width: 38%;
+  margin: 4px 0 24px 36px;
+}
+.pr-img-float-inner {
+  width: 100%; aspect-ratio: 4 / 3;
+  background: linear-gradient(135deg, #e8e8e8 0%, #f4f4f4 100%);
+  border-radius: 2px;
+}
+.pr-img-float figcaption {
+  font-size: 12px; color: var(--text-disabled);
+  margin-top: 8px; line-height: 1.5;
+}
+.pr-clearfix::after { content: ''; display: table; clear: both; }
+
+/* ── SIDEBAR ──────────────────────────────────────────────── */
+.pr-sidebar {
+  position: sticky;
+  top: calc(86px + 40px);
+  display: flex; flex-direction: column; gap: 32px;
+}
+
+.pr-sidebar-block {
+  border-top: 1px solid var(--neutral-200);
+  padding-top: 24px;
+}
+.pr-sidebar-label {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--text-disabled);
+  margin-bottom: 12px;
+}
+.pr-sidebar-date {
+  font-size: 16px; font-weight: 500; color: var(--text-primary);
+}
+.pr-sidebar-cat {
+  font-size: 13px; color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* Share buttons */
+.pr-share { display: flex; gap: 8px; flex-wrap: wrap; }
+.pr-share-btn {
+  width: 36px; height: 36px; border-radius: 2px;
+  border: 1px solid var(--neutral-200);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--neutral-700);
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+  cursor: pointer;
+}
+.pr-share-btn:hover { border-color: var(--primary-500); color: var(--primary-500); }
+.pr-share-btn svg { width: 15px; height: 15px; fill: currentColor; }
+.pr-share-btn--copy svg { fill: none; stroke: currentColor; stroke-width: 1.5; }
+.pr-copy-tip {
+  font-size: 12px; color: var(--accent-500);
+  margin-top: 8px; opacity: 0; transition: opacity 0.2s;
+}
+.pr-copy-tip.show { opacity: 1; }
+
+/* Back link */
+.pr-back {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 14px; font-weight: 500; color: var(--text-secondary);
+  transition: color 0.2s;
+}
+.pr-back:hover { color: var(--primary-500); }
+.pr-back svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.2s; }
+.pr-back:hover svg { transform: translateX(-3px); }
+
+/* Related */
+.pr-related-list { display: flex; flex-direction: column; gap: 16px; }
+.pr-related-item { display: flex; flex-direction: column; gap: 4px; }
+.pr-related-date { font-size: 11px; color: var(--text-disabled); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+.pr-related-title { font-size: 14px; color: var(--text-secondary); line-height: 1.5; transition: color 0.2s; }
+.pr-related-item:hover .pr-related-title { color: var(--primary-500); }
+
+/* ════════════════════════════════════════════════════════════
+   ABOUT BOILERPLATE  — bg: #f4f4f4
+════════════════════════════════════════════════════════════ */
+.pr-about { background: var(--bg-subtle); }
+
+.pr-about-block {
+  display: grid; grid-template-columns: 220px 1fr;
+  gap: 64px; align-items: start;
+  padding: 48px 0;
+  border-top: 1px solid var(--neutral-200);
+}
+.pr-about-block:first-child { border-top: none; padding-top: 0; }
+.pr-about-block:last-child { padding-bottom: 0; }
+
+/* Logo placeholder */
+.pr-logo-wrap {
+  display: flex; align-items: flex-start; padding-top: 4px;
+}
+.pr-logo-box {
+  width: 160px; height: 64px;
+  background: var(--neutral-200);
+  border-radius: 2px;
+  display: flex; align-items: center; justify-content: center;
+}
+.pr-logo-text {
+  font-family: var(--font-primary); font-size: 18px; font-weight: 800;
+  letter-spacing: -0.03em; color: var(--neutral-700);
+}
+
+.pr-about-heading {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--text-primary);
+  margin-bottom: 16px;
+}
+.pr-about-body {
+  font-size: 15px; line-height: 1.75; color: var(--text-secondary);
+}
+.pr-about-body p { margin-bottom: 12px; }
+.pr-about-body p:last-child { margin-bottom: 0; }
+.pr-about-body a { color: var(--primary-500); text-decoration: underline; text-underline-offset: 3px; }
+.pr-about-body a:hover { color: var(--primary-900); }
+.pr-trademark {
+  font-size: 12px; color: var(--text-disabled);
+  line-height: 1.7; margin-top: 12px;
+}
+
+/* ════════════════════════════════════════════════════════════
+   MEDIA CONTACT  — bg: #000000
+════════════════════════════════════════════════════════════ */
+.pr-contact { background: var(--bg-dark); }
+
+.pr-contact-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+.pr-contact-col {
+  padding: 56px 48px;
+  border-right: 1px solid rgba(255,255,255,0.07);
+}
+.pr-contact-col:last-child { border-right: none; }
+
+.pr-contact-label {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--accent-100);
+  margin-bottom: 24px;
+}
+.pr-contact-name {
+  font-family: var(--font-display); font-size: 28px;
+  font-weight: 400; color: var(--text-inv);
+  line-height: 1.2; margin-bottom: 4px;
+}
+.pr-contact-org {
+  font-size: 14px; color: var(--text-inv-2); margin-bottom: 28px;
+}
+.pr-contact-details { display: flex; flex-direction: column; gap: 12px; }
+.pr-contact-row {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 15px; color: var(--text-inv-2);
+}
+.pr-contact-row svg {
+  width: 16px; height: 16px; fill: none; stroke: var(--accent-100);
+  stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+  flex-shrink: 0;
+}
+.pr-contact-row a { color: var(--text-inv-2); transition: color 0.2s; }
+.pr-contact-row a:hover { color: var(--accent-100); }
+
+/* ════════════════════════════════════════════════════════════
+   MORE PRESS RELEASES  — bg: #ffffff
+════════════════════════════════════════════════════════════ */
+.pr-more { background: var(--bg-default); }
+
+.pr-more-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  background: var(--neutral-200);
+}
+.pr-card {
+  background: var(--bg-default);
+  padding: 0;
+  display: flex; flex-direction: column;
+  position: relative; overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+.pr-card::after {
+  content: ''; position: absolute;
+  bottom: 0; left: 0; right: 0; height: 3px;
+  background: transparent;
+  transition: background 0.4s ease;
+}
+.pr-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.08); }
+.pr-card:hover::after { background: var(--primary-500); }
+
+.pr-card-img {
+  width: 100%; aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #e8e8e8 0%, #f0f0f0 100%);
+  flex-shrink: 0; overflow: hidden;
+  transition: transform 0.4s ease;
+}
+.pr-card:hover .pr-card-img { transform: scale(1.02); }
+
+.pr-card-body { padding: 28px 28px 32px; display: flex; flex-direction: column; flex: 1; }
+.pr-card-date {
+  font-size: 12px; font-weight: 500; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--text-disabled);
+  margin-bottom: 10px;
+}
+.pr-card-title {
+  font-family: var(--font-display); font-size: 18px; font-weight: 400;
+  color: var(--text-primary); line-height: 1.4;
+  flex: 1; margin-bottom: 20px;
+}
+.pr-card-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13px; font-weight: 500; color: var(--primary-500);
+  transition: color 0.2s;
+}
+.pr-card-link svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.2s; }
+.pr-card:hover .pr-card-link { color: var(--primary-900); }
+.pr-card:hover .pr-card-link svg { transform: translateX(3px); }
+
+/* ── PREV / NEXT NAV ──────────────────────────────────────── */
+.pr-nav {
+  background: var(--bg-default);
+  border-top: 1px solid var(--neutral-200);
+  padding: 36px 0;
+}
+.pr-nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+}
+.pr-nav-link {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 14px; font-weight: 500; color: var(--text-secondary);
+  transition: color 0.2s;
+  max-width: 320px;
+}
+.pr-nav-link:hover { color: var(--primary-500); }
+.pr-nav-link--next { flex-direction: row-reverse; text-align: right; }
+.pr-nav-link svg { width: 32px; height: 32px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.pr-nav-link:hover svg { stroke: var(--primary-500); }
+.pr-nav-divider { width: 1px; height: 32px; background: var(--neutral-200); }
+.pr-nav-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-disabled); display: block; margin-bottom: 4px; }
+.pr-nav-title { font-size: 14px; line-height: 1.4; }
+
+/* ════════════════════════════════════════════════════════════
+   FOOTER  — bg: #ffffff
+════════════════════════════════════════════════════════════ */
+.footer {
+  background: var(--bg-default);
+  border-top: 1px solid var(--neutral-200);
+  padding: var(--py) 0;
+}
+.footer-cols {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1.5fr 1.5fr auto;
+  gap: 80px; margin-bottom: 48px;
+}
+.footer-col-head {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: #000; margin-bottom: 20px;
+}
+.footer-links { display: flex; flex-direction: column; gap: 12px; }
+.footer-link { font-size: 14px; color: var(--text-secondary); line-height: 1.4; transition: color 0.2s; }
+.footer-link:hover { color: var(--primary-900); }
+.footer-link sup { font-size: 9px; vertical-align: super; }
+.footer-social { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; padding-top: 40px; }
+.footer-social-link {
+  width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #ffffff; transition: opacity 0.15s, transform 0.15s;
+}
+.footer-social-link:hover { opacity: 0.85; transform: translateY(-2px); }
+.footer-social-link--linkedin  { background: #0077b5; }
+.footer-social-link--youtube   { background: #ff0000; }
+.footer-social-link--instagram { background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+.footer-social-link svg { width: 16px; height: 16px; fill: currentColor; }
+.footer-bottom {
+  display: flex; align-items: center; justify-content: space-between;
+  border-top: 1px solid var(--neutral-200); padding-top: 24px;
+  gap: 16px; flex-wrap: wrap;
+}
+.footer-copy { font-size: 14px; color: var(--neutral-600); }
+.footer-legal { display: flex; gap: 0; flex-wrap: wrap; align-items: center; }
+.footer-legal-link { font-size: 13px; color: var(--neutral-600); transition: color 0.2s; }
+.footer-legal-link:hover { color: var(--primary-900); }
+.footer-sep { font-size: 13px; color: var(--neutral-200); padding: 0 10px; }
+
+/* ════════════════════════════════════════════════════════════
+   RESPONSIVE
+════════════════════════════════════════════════════════════ */
+@media (max-width: 1200px) {
+  :root { --px: 60px; }
+  .pr-layout { gap: 56px; }
+  .footer-cols { grid-template-columns: 1fr 1fr 1fr; gap: 40px; }
+}
+@media (max-width: 900px) {
+  :root { --px: 32px; --py: 60px; }
+  .nav-menu { display: none; }
+  .nav-toggle { display: flex; }
+  .nav.nav-open .nav-menu {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+    position: fixed; top: 86px; left: 0; right: 0;
+    background: var(--bg-subtle); border-bottom: 1px solid var(--neutral-200);
+    padding: 24px var(--px) 32px; z-index: 199;
+  }
+  .nav.nav-open .nav-links-list { flex-direction: column; align-items: flex-start; width: 100%; }
+  .pr-layout { grid-template-columns: 1fr; gap: 48px; }
+  .pr-sidebar { position: static; }
+  .pr-about-block { grid-template-columns: 1fr; gap: 24px; }
+  .pr-contact-grid { grid-template-columns: 1fr; }
+  .pr-contact-col { padding: 36px 0; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .pr-contact-col:last-child { border-bottom: none; }
+  .pr-more-grid { grid-template-columns: 1fr; }
+  .pr-img-float { float: none; width: 100%; margin: 0 0 24px 0; }
+  .footer-cols { grid-template-columns: 1fr 1fr; gap: 32px; }
+}
+@media (max-width: 600px) {
+  :root { --px: 24px; --py: 48px; }
+  .pr-hero h1 { font-size: 32px; }
+  .pr-contact-col { padding: 32px 0; }
+  .pr-highlights { padding: 28px 32px; }
+  .pr-hi-grid { grid-template-columns: 1fr; gap: 28px; }
+  .pr-hi-item { border-right: none; padding-right: 0; margin-right: 0; border-bottom: 1px solid rgba(255,255,255,0.07); padding-bottom: 28px; }
+  .pr-hi-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .pr-quote { padding-left: 20px; }
+  .footer-cols { grid-template-columns: 1fr; }
+  .pr-nav-link--next .pr-nav-title { display: none; }
+}
+
+/* ── REDUCED MOTION ──────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ NAV ═════════════════════════════════════════════════ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="/" class="nav-logo" aria-label="Ascendion home">
+      <span class="nav-logo-text">ASCENDION</span>
+      <span class="nav-logo-tagline">Engineering to elevate life</span>
+    </a>
+    <nav class="nav-menu" aria-label="Main">
+      <ul class="nav-links-list">
+        <li>
+          <a href="#" class="nav-link nav-link--aava">
+            AAVA<sup>™</sup>
+            <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </li>
+        <li><a href="#" class="nav-link">What We Do</a></li>
+        <li><a href="#" class="nav-link">Who We Serve</a></li>
+        <li><a href="#" class="nav-link">How We Deliver</a></li>
+        <li><a href="#" class="nav-link active">Insights &amp; Impact</a></li>
+        <li><a href="#" class="nav-link">Careers</a></li>
+      </ul>
+      <a href="#" class="btn btn-primary btn-sm">
+        <span class="btn__label">Get In Touch</span>
+        <span class="btn__icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ══ HERO ════════════════════════════════════════════════ -->
+<section class="pr-hero">
+  <div class="container pr-hero-inner">
+
+    <nav class="pr-breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <svg viewBox="0 0 10 10" fill="none"><path d="M3 2l4 3-4 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <a href="/press-releases/">Press Releases</a>
+      <svg viewBox="0 0 10 10" fill="none"><path d="M3 2l4 3-4 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Board Announcement</span>
+    </nav>
+
+    <div class="pr-meta">
+      <span class="pr-tag">
+        <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3" fill="currentColor"/></svg>
+        Press Release
+      </span>
+      <span class="pr-date">August 5, 2025</span>
+    </div>
+
+    <h1>Debashis Chatterjee Joins Ascendion Board to Shape the Future of AI-Powered Software Engineering</h1>
+
+  </div>
+
+  <!-- Hero image placeholder — bleeds edge to edge within container -->
+  <div class="container" style="padding-top: 48px; padding-bottom: 0;">
+    <div class="pr-hero-img"></div>
+  </div>
+</section>
+
+<!-- ══ ARTICLE ══════════════════════════════════════════════ -->
+<section class="pr-article">
+  <div class="container">
+    <div class="pr-layout">
+
+      <!-- ── MAIN ─────────────────────────────────────────── -->
+      <main class="pr-main">
+
+        <!-- Key highlights -->
+        <div class="pr-highlights">
+          <div class="pr-highlights-label">Key highlights</div>
+          <div class="pr-hi-grid">
+
+            <div class="pr-hi-item">
+              <div class="pr-hi-num">01</div>
+              <div class="pr-hi-title">Boardroom firepower</div>
+              <p class="pr-hi-desc">Debashis Chatterjee brings decades at the helm of global IT and digital transformation to Ascendion's board.</p>
+            </div>
+
+            <div class="pr-hi-item">
+              <div class="pr-hi-num">02</div>
+              <div class="pr-hi-title">Proven at scale</div>
+              <p class="pr-hi-desc">Veteran tech leader with a track record of scaling billion-dollar businesses across Cognizant and LTIMindtree.</p>
+            </div>
+
+            <div class="pr-hi-item">
+              <div class="pr-hi-num">03</div>
+              <div class="pr-hi-title">Strategic depth</div>
+              <p class="pr-hi-desc">Adds deep operating insight to Ascendion's mission to build the next generation of AI-powered software engineering.</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Article body -->
+        <div class="pr-body">
+          <p class="pr-dateline">Basking Ridge, NJ &ndash; 5 August 2025 &mdash;</p>
+
+          <p>Ascendion, a fast-rising leader in AI-powered software engineering, today announced the appointment of Debashis Chatterjee (DC) to its Board of Directors. His appointment marks a pivotal move in Ascendion's strategy to lead the transformation of software engineering in the AI era.</p>
+
+          <p>DC has over three decades of extensive business and technology experience driving multi-billion-dollar transformations and strategic growth initiatives across Fortune 500 clients and global enterprises. DC served as CEO and Managing Director at Mindtree from 2019, where he led the strategic merger with LTI to form LTIMindtree in 2022 — India's sixth-largest IT services company.</p>
+
+          <div class="pr-quote">
+            <p>"AI is redefining how software is built, and DC's leadership will help Ascendion stay ahead of this transformation. DC has a rare ability to drive innovation at scale, and his deep operational insight will guide us as we redefine how engineering services are delivered."</p>
+            <div class="pr-quote-attr">
+              Hiten Patel
+              <span>Chairman, Ascendion Board of Directors</span>
+            </div>
+          </div>
+
+          <p>Prior to LTIMindtree, DC spent more than two decades in key senior executive roles at Cognizant, including his position as President of Digital Systems &amp; Technology and Head of Global Delivery. He was instrumental in establishing and growing Cognizant's Banking &amp; Financial Services vertical into the company's largest industry practice.</p>
+
+          <div class="pr-quote">
+            <p>"The future requires bold leadership with a powerful focus on culture and ethics. DC brings world-class operational excellence, along with a deep understanding of how to successfully orchestrate human performance for technology-fueled impact."</p>
+            <div class="pr-quote-attr">
+              Karthik Krishnamurthy
+              <span>Chief Executive Officer, Ascendion</span>
+            </div>
+          </div>
+
+          <p>Ascendion continues to expand its global footprint, empowering enterprises to deliver results with greater speed, precision, and scale. At the core is AAVA&trade;, Ascendion's agentic AI platform, which integrates AI agents with human insight to accelerate software delivery and unlock business impact across the software lifecycle.</p>
+
+          <!-- Float image right — person photo placeholder -->
+          <figure class="pr-img-float">
+            <div class="pr-img-float-inner"></div>
+            <figcaption>Debashis Chatterjee joins Ascendion Board to Shape the Future of AI-Powered Software Engineering</figcaption>
+          </figure>
+
+          <div class="pr-quote">
+            <p>"AI is not simply the next fad in IT services; it will usher in a reset of the industry, beginning its journey to the next S-Curve. Ascendion's rapid progress and AI-native mindset stand out, and I'm excited to contribute to a company creating immense value for its clients."</p>
+            <div class="pr-quote-attr">
+              Debashis Chatterjee
+              <span>Member, Ascendion Board of Directors</span>
+            </div>
+          </div>
+
+          <div class="pr-clearfix"></div>
+        </div>
+
+      </main>
+
+      <!-- ── SIDEBAR ────────────────────────────────────────── -->
+      <aside class="pr-sidebar">
+
+        <!-- Date & category -->
+        <div class="pr-sidebar-block">
+          <div class="pr-sidebar-label">Published</div>
+          <div class="pr-sidebar-date">August 5, 2025</div>
+          <div class="pr-sidebar-cat">Board &amp; Leadership</div>
+        </div>
+
+        <!-- Share -->
+        <div class="pr-sidebar-block">
+          <div class="pr-sidebar-label">Share</div>
+          <div class="pr-share">
+            <a href="#" class="pr-share-btn" aria-label="Share on LinkedIn" title="Share on LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="pr-share-btn" aria-label="Share on X" title="Share on X (Twitter)">
+              <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <button class="pr-share-btn pr-share-btn--copy" id="copyBtn" aria-label="Copy link">
+              <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+            </button>
+          </div>
+          <div class="pr-copy-tip" id="copyTip">Link copied!</div>
+        </div>
+
+        <!-- Back link -->
+        <div class="pr-sidebar-block">
+          <a href="/press-releases/" class="pr-back">
+            <svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg>
+            All press releases
+          </a>
+        </div>
+
+        <!-- Related -->
+        <div class="pr-sidebar-block">
+          <div class="pr-sidebar-label">Recent releases</div>
+          <ul class="pr-related-list">
+            <li class="pr-related-item">
+              <a href="https://ascendion.com/press-releases/ascendion-recognized-as-a-global-leader-in-the-isg-provider-lens-for-generative-ai-services-2025/">
+                <div class="pr-related-date">Oct 23, 2025</div>
+                <div class="pr-related-title">Ascendion Recognized as a Global Leader in the ISG Provider Lens for Generative AI Services 2025</div>
+              </a>
+            </li>
+            <li class="pr-related-item">
+              <a href="#">
+                <div class="pr-related-date">Jun 12, 2025</div>
+                <div class="pr-related-title">Ascendion Launches AAVA™ Platform to Accelerate Enterprise AI Adoption</div>
+              </a>
+            </li>
+            <li class="pr-related-item">
+              <a href="#">
+                <div class="pr-related-date">Mar 4, 2025</div>
+                <div class="pr-related-title">Ascendion Named Rising Star in ISG Provider Lens for Digital Engineering Services 2025</div>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ════════════════════════════════════════════════ -->
+<section class="pr-about">
+  <div class="container">
+
+    <div class="pr-about-block">
+      <div class="pr-logo-wrap">
+        <div class="pr-logo-box">
+          <span class="pr-logo-text">ASCENDION</span>
+        </div>
+      </div>
+      <div>
+        <div class="pr-about-heading">About Ascendion</div>
+        <div class="pr-about-body">
+          <p>Ascendion is a leader in AI-powered software engineering, helping businesses innovate faster, smarter, and with greater impact. We partner with Global 2000 clients across North America, UK, Europe, and APAC to solve complex challenges in data, experience design, software product engineering, and workforce transformation. Powered by expert engineers, thousands of AI agents, and our Engineering to the Power of AI&trade; (Engineering<sup>AI</sup>) method, we deliver measurable outcomes that build trust, unlock value, and accelerate growth. Learn more at <a href="https://ascendion.com">ascendion.com</a>.</p>
+          <p class="pr-trademark">Engineering to the Power of AI&trade;, AAVA&trade;, Engineering<sup>AI</sup>, Engineering to Elevate Life&trade;, Enterprise Platforms<sup>AI</sup>, Data &amp; Insights<sup>AI</sup>, Experience<sup>AI</sup>, GCC<sup>AI</sup>, Operations<sup>AI</sup>, Platform Engineering<sup>AI</sup>, Product<sup>AI</sup>, and Quality Engineering<sup>AI</sup> are trademarks or service marks of Ascendion&reg;. AAVA&trade; is pending registration. Unauthorized use is strictly prohibited.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ MEDIA CONTACT ════════════════════════════════════════ -->
+<section class="pr-contact" style="padding: 0;">
+  <div class="pr-contact-grid">
+
+    <div class="pr-contact-col">
+      <div class="pr-contact-label">Media contact</div>
+      <div class="pr-contact-name">Vinutha Naik</div>
+      <div class="pr-contact-org">Ascendion</div>
+      <div class="pr-contact-details">
+        <div class="pr-contact-row">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.5 12a19.79 19.79 0 01-3.07-8.67A2 2 0 013.41 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.91 8.91a16 16 0 006.29 6.29l1.27-.76a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          <a href="tel:+919731339000">+91 97313 39000</a>
+        </div>
+        <div class="pr-contact-row">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:vinutha.naik@ascendion.com">vinutha.naik@ascendion.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pr-contact-col">
+      <div class="pr-contact-label">Company contact</div>
+      <div class="pr-contact-name">Ascendion</div>
+      <div class="pr-contact-org">Corporate Communications</div>
+      <div class="pr-contact-details">
+        <div class="pr-contact-row">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          <a href="https://ascendion.com">ascendion.com</a>
+        </div>
+        <div class="pr-contact-row">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:press@ascendion.com">press@ascendion.com</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ MORE PRESS RELEASES ══════════════════════════════════ -->
+<section class="pr-more">
+  <div class="container">
+
+    <div class="s-head">
+      <div class="lbl lbl--dark">Keep reading</div>
+      <h2 class="rv">More press releases</h2>
+    </div>
+
+    <div class="pr-more-grid">
+
+      <a href="https://ascendion.com/press-releases/ascendion-recognized-as-a-global-leader-in-the-isg-provider-lens-for-generative-ai-services-2025/" class="pr-card rv">
+        <div class="pr-card-img"></div>
+        <div class="pr-card-body">
+          <div class="pr-card-date">October 23, 2025</div>
+          <h3 class="pr-card-title">Ascendion Recognized as a Global Leader in the ISG Provider Lens for Generative AI Services 2025</h3>
+          <span class="pr-card-link">
+            Read more
+            <svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg>
+          </span>
+        </div>
+      </a>
+
+      <a href="#" class="pr-card rv d1">
+        <div class="pr-card-img"></div>
+        <div class="pr-card-body">
+          <div class="pr-card-date">June 12, 2025</div>
+          <h3 class="pr-card-title">Ascendion Launches AAVA™ Platform to Accelerate Enterprise AI Adoption Across the Software Lifecycle</h3>
+          <span class="pr-card-link">
+            Read more
+            <svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg>
+          </span>
+        </div>
+      </a>
+
+      <a href="#" class="pr-card rv d2">
+        <div class="pr-card-img"></div>
+        <div class="pr-card-body">
+          <div class="pr-card-date">March 4, 2025</div>
+          <h3 class="pr-card-title">Ascendion Named Rising Star in ISG Provider Lens for Digital Engineering Services 2025</h3>
+          <span class="pr-card-link">
+            Read more
+            <svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg>
+          </span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ PREV / NEXT NAV ══════════════════════════════════════ -->
+<div class="pr-nav">
+  <div class="container pr-nav-inner">
+
+    <a href="#" class="pr-nav-link pr-nav-link--prev">
+      <svg viewBox="0 0 24 24"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      <div>
+        <span class="pr-nav-label">Previous</span>
+        <span class="pr-nav-title">Ascendion Named Rising Star in ISG Provider Lens for Digital Engineering Services 2025</span>
+      </div>
+    </a>
+
+    <div class="pr-nav-divider"></div>
+
+    <a href="https://ascendion.com/press-releases/ascendion-recognized-as-a-global-leader-in-the-isg-provider-lens-for-generative-ai-services-2025/" class="pr-nav-link pr-nav-link--next">
+      <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      <div>
+        <span class="pr-nav-label">Next</span>
+        <span class="pr-nav-title">Ascendion Recognized as a Global Leader in the ISG Provider Lens for Generative AI Services 2025</span>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<!-- ══ FOOTER ═══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-col-head">What We Do</div>
+        <ul class="footer-links">
+          <li><a href="#" class="footer-link">Applied AI</a></li>
+          <li><a href="#" class="footer-link">GCC<sup>AI</sup></a></li>
+          <li><a href="#" class="footer-link">Product<sup>AI</sup></a></li>
+          <li><a href="#" class="footer-link">Data &amp; Insights<sup>AI</sup></a></li>
+          <li><a href="#" class="footer-link">Salesforce Implementation</a></li>
+          <li><a href="#" class="footer-link">Quality Engineering<sup>AI</sup></a></li>
+          <li><a href="#" class="footer-link">Experience<sup>AI</sup></a></li>
+          <li><a href="#" class="footer-link">Operations<sup>AI</sup></a></li>
+          <li><a href="#" class="footer-link">AI Workforce Transformation</a></li>
+          <li><a href="#" class="footer-link">Enterprise Platform</a></li>
+          <li><a href="#" class="footer-link">Platform Engineering<sup>AI</sup></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">Industries</div>
+        <ul class="footer-links">
+          <li><a href="#" class="footer-link">Banking &amp; Financial Services</a></li>
+          <li><a href="#" class="footer-link">Communications, Media and Entertainment</a></li>
+          <li><a href="#" class="footer-link">Healthcare &amp; Life Sciences</a></li>
+          <li><a href="#" class="footer-link">Retail and Consumer Goods</a></li>
+          <li><a href="#" class="footer-link">High-tech</a></li>
+          <li><a href="#" class="footer-link">Travel and Hospitality</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">Who We Are</div>
+        <ul class="footer-links">
+          <li><a href="#" class="footer-link">Leadership</a></li>
+          <li><a href="#" class="footer-link">Analyst Recognition</a></li>
+          <li><a href="#" class="footer-link">Certifications</a></li>
+          <li><a href="#" class="footer-link">Locations</a></li>
+          <li><a href="#" class="footer-link">ESG</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-head">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#" class="footer-link">Insights and impact</a></li>
+          <li><a href="#" class="footer-link">Careers India</a></li>
+          <li><a href="#" class="footer-link">Careers North America</a></li>
+          <li><a href="#" class="footer-link">Careers Europe</a></li>
+          <li><a href="#" class="footer-link">Careers Asia Pacific</a></li>
+          <li><a href="#" class="footer-link">Global Delivery Hubs</a></li>
+          <li><a href="#" class="footer-link">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link footer-social-link--linkedin" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" class="footer-social-link footer-social-link--youtube" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="#" class="footer-social-link footer-social-link--instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">Copyright 2026, ASCENDION. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#" class="footer-legal-link">Privacy Policy</a>
+        <span class="footer-sep">|</span>
+        <a href="#" class="footer-legal-link">Terms of Use</a>
+        <span class="footer-sep">|</span>
+        <a href="#" class="footer-legal-link">Accessibility Disclosure</a>
+        <span class="footer-sep">|</span>
+        <a href="#" class="footer-legal-link">AI-enhanced Content Notice</a>
+        <span class="footer-sep">|</span>
+        <a href="#" class="footer-legal-link">Security Disclosure Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ SCRIPTS ══════════════════════════════════════════════ -->
+<script>
+(function () {
+  'use strict';
+
+  /* Nav scroll shadow */
+  var nav = document.getElementById('nav');
+  window.addEventListener('scroll', function () {
+    nav.classList.toggle('scrolled', window.scrollY > 8);
+  }, { passive: true });
+
+  /* Mobile nav toggle */
+  document.getElementById('navToggle').addEventListener('click', function () {
+    var expanded = this.getAttribute('aria-expanded') === 'true';
+    this.setAttribute('aria-expanded', String(!expanded));
+    nav.classList.toggle('nav-open');
+  });
+
+  /* Scroll reveal */
+  var revealObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); }
+    });
+  }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+  document.querySelectorAll('.rv').forEach(function (el) { revealObs.observe(el); });
+  /* Fallback: immediately reveal any .rv already in viewport on load */
+  setTimeout(function () {
+    document.querySelectorAll('.rv:not(.in)').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) { el.classList.add('in'); }
+    });
+  }, 120);
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  var copyTip = document.getElementById('copyTip');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      navigator.clipboard.writeText(window.location.href).then(function () {
+        copyTip.classList.add('show');
+        setTimeout(function () { copyTip.classList.remove('show'); }, 2000);
+      });
+    });
+  }
+
+})();
+</script>
+
+</body>
+</html>
